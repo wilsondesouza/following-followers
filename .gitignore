@@ -1,0 +1,73 @@
+# Arquivos e pastas para ignorar no repositório público
+
+# Ambientes virtuais Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Build e dist do PyInstaller/auto-py-to-exe
+python/dist/
+python/build/
+python/*.spec
+*.spec
+
+# Dependências e cache do Flutter
+flutter/.dart_tool/
+flutter/.idea/
+flutter/.vscode/
+flutter/build/
+flutter/pubspec.lock
+
+# Arquivos temporários e de sistema
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Imagens e ícones gerados para executáveis (opcional, se não quiser versionar)
+python/assets/*.ico
+python/OIG4.ico
+python/OIG4.png
+flutter/assets/OIG4.png
+
+# Saída de testes e relatórios
+coverage/
+*.coverage
+
+# Node_modules (caso use dependências JS)
+web/node_modules/
+
+# Arquivos de configuração locais
+.env
+
+# Outros arquivos gerados
+web/.vscode/
+web/.idea/
+
+# Excluir executáveis gerados
+*.exe
+
+# Excluir APK/IPA gerados pelo Flutter
+flutter/build/app/outputs/
+
+# Excluir arquivos de backup
+*~
+
+# Excluir arquivos de configuração do VSCode
+.vscode/
+
+# Excluir arquivos de configuração do JetBrains
+.idea/
+
+# Excluir arquivos de configuração do Windows
+Desktop.ini
+
+# Excluir arquivos de configuração do Mac
+.DS_Store
+
+# Excluir arquivos de configuração do Linux
+*.swp
+
+# Excluir arquivos de configuração do Git
+.git/

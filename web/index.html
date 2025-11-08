@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Followverso</title>
+    <link rel="icon" type="image/x-icon" href="../assets/OIG4.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="parent">
+
+        <div></div>
+
+        <div class="icon">
+            <img src="assets/OIG4.png" alt="GitHub Followverso Icon">
+        </div>
+
+        <div></div>
+        <div></div>
+
+        <div class="container">
+            <h1>GitHub Followverso</h1>
+            <form id="githubForm">
+                <label for="profileUrl">Cole o link do perfil do GitHub:</label>
+                <input type="text" id="profileUrl" placeholder="https://github.com/usuario" required>
+                <label for="token">Token pessoal do GitHub (opcional, recomendado):</label>
+                <input type="password" id="token" placeholder="Personal Access Token (opcional)">
+                <div style="font-size:0.93em;color:#8b949e;margin-bottom:10px;">Para evitar limites, gere um token em <a
+                        href='https://github.com/settings/tokens' target='_blank'
+                        style='color:#2ea44f;'>https://github.com/settings/tokens</a> (sem escopos necessários).</div>
+                <button type="submit">Comparar</button>
+            </form>
+            <div id="error" class="error"></div>
+            <div id="results" style="display:none;">
+                <div class="tabs">
+                    <div class="tab active" id="tab1">Seguidores que você não segue</div>
+                    <div class="tab" id="tab2">Seguindo que não te seguem</div>
+                </div>
+                <div class="tab-content" id="tabContent1"></div>
+                <div class="tab-content" id="tabContent2" style="display:none;"></div>
+            </div>
+        </div>
+
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
