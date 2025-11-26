@@ -2,12 +2,16 @@
 
 Aplicação desktop desenvolvida em Python para comparar as listas de following e followers de um perfil do GitHub.
 
-<img src="" />
+<img src="https://i.ibb.co/kg6XMmhC/followverso-desktop.png" />
+
+---
 
 ## Requisitos
 
 - Python 3.8 ou superior
 - Bibliotecas necessárias (instalar via pip)
+
+---
 
 ## Instalação
 
@@ -22,6 +26,8 @@ ou use o arquivo requirements.txt:
 ```bash
 pip install -r requirements.txt
 ```
+
+---
 
 ## Como usar
 
@@ -43,16 +49,20 @@ python app.py
    - **Seguidores que você não segue**: Lista de pessoas que seguem o perfil, mas não são seguidas de volta.
    - **Seguindo que não te seguem**: Lista de pessoas que o perfil segue, mas que não seguem de volta.
 
+---
+
 ## Gerar executável (opcional)
 
 Para criar um executável stand-alone, use PyInstaller:
 
 ```bash
 pip install pyinstaller
-pyinstaller --noconfirm --onefile --name "GitHub Followverso" --windowed --add-data "caminho/para/customtkinter" --icon="caminho/para/OIG4.ico" "app.py"
+pyinstaller --noconfirm --onefile --name "GitHub Followverso" --windowed --add-data "caminho/para/customtkinter" --icon="caminho/para/image.ico" "app.py"
 ```
 
 O executável estará na pasta `dist/`.
+
+---
 
 ## Características
 
@@ -63,11 +73,9 @@ O executável estará na pasta `dist/`.
 - Tratamento de erros completo
 - Multi-threading para não travar a interface durante buscas
 
+---
+
 ## Limitações da API do GitHub
 
 - Sem token: 60 requisições por hora
 - Com token: 5000 requisições por hora
-
-## Licença
-
-Livre para uso pessoal e educacional.

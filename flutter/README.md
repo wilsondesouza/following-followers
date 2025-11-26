@@ -2,13 +2,17 @@
 
 Aplicação mobile desenvolvida em Flutter para comparar as listas de following e followers de um perfil do GitHub.
 
-<img src="" />
+<img src="https://i.ibb.co/jnnJLLW/followverso-mobile.png" width=400 />
+
+---
 
 ## Requisitos
 
 - Flutter SDK 3.0.0 ou superior
 - Android Studio / Xcode (para emuladores)
 - Dart SDK incluído no Flutter
+
+---
 
 ## Instalação
 
@@ -27,6 +31,8 @@ cd flutter
 flutter pub get
 ```
 
+---
+
 ## Como executar
 
 ### Android
@@ -44,6 +50,8 @@ flutter run
 flutter run -d chrome
 ```
 
+---
+
 ## Estrutura do projeto
 
 ```
@@ -59,6 +67,8 @@ lib/
     └── user_list_item.dart  # Widget customizado para exibir usuários
 ```
 
+---
+
 ## Funcionalidades
 
 - 📱 Interface mobile moderna e responsiva
@@ -72,6 +82,8 @@ lib/
 - ⚡ Requisições paginadas e otimizadas
 - 🛡️ Tratamento completo de erros
 
+---
+
 ## Gerar APK (Android)
 
 ```bash
@@ -80,11 +92,7 @@ flutter build apk --release
 
 O APK estará em: `build/app/outputs/flutter-apk/app-release.apk`
 
-## Gerar IPA (iOS)
-
-```bash
-flutter build ios --release
-```
+---
 
 ## Limitações da API do GitHub
 
@@ -92,15 +100,3 @@ flutter build ios --release
 - Com token: 5000 requisições por hora
 
 Recomenda-se gerar um token em https://github.com/settings/tokens
-
-## Permissões necessárias
-
-### Android
-- Internet (já configurado)
-
-### iOS
-- Internet (já configurado)
-
-## Licença
-
-Livre para uso pessoal e educacional.

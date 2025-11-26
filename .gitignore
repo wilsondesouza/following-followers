@@ -25,7 +25,7 @@ flutter/pubspec.lock
 .DS_Store
 Thumbs.db
 
-# Imagens e ícones gerados para executáveis (opcional, se não quiser versionar)
+# Imagens e ícones gerados para executáveis
 python/assets/*.ico
 python/OIG4.ico
 python/OIG4.png

@@ -2,12 +2,16 @@
 
 Aplicação web desenvolvida em HTML, CSS e JavaScript para comparar as listas de following e followers de um perfil do GitHub.
 
-<img src="" />
+<img src="https://i.ibb.co/p6G9WhG8/followverso-website.png" />
+
+---
 
 ## Requisitos
 
 - Navegador moderno (Chrome, Firefox, Edge, Safari)
 - Conexão com a internet
+
+---
 
 ## Instalação e uso
 
@@ -15,6 +19,8 @@ Aplicação web desenvolvida em HTML, CSS e JavaScript para comparar as listas d
 2. Abra o arquivo `index.html` em seu navegador.
 
 Não é necessário instalar dependências ou servidores locais. Basta abrir o arquivo ou executar um `Live Server`(marketplace VS)!
+
+---
 
 ## Como usar
 
@@ -27,6 +33,8 @@ Não é necessário instalar dependências ou servidores locais. Basta abrir o a
    - **Seguidores que você não segue**: Lista de pessoas que seguem o perfil, mas não são seguidas de volta.
    - **Seguindo que não te seguem**: Lista de pessoas que o perfil segue, mas que não seguem de volta.
 
+---
+
 ## Características
 
 - Interface moderna, responsiva e escura (estilo GitHub)
@@ -36,11 +44,9 @@ Não é necessário instalar dependências ou servidores locais. Basta abrir o a
 - Tratamento de erros completo
 - Não requer instalação
 
+---
+
 ## Limitações da API do GitHub
 
 - Sem token: 60 requisições por hora
 - Com token: 5000 requisições por hora
-
-## Licença
-
-Livre para uso pessoal e educacional.

@@ -15,7 +15,7 @@ class GitHubFollowersApp(ctk.CTk):
         super().__init__()
 
         # Ícone da janela
-        self.wm_iconbitmap("C:/Users/Wilson/Desktop/Estudos/Programacao/JavaScript/following-followers/python/assets/OIG4.ico")
+        self.wm_iconbitmap("caminho/para/imagem.ico") # Caminho absoluto do logotipo
         self.title("GitHub Followverso")
         self.geometry("800x700")     
         self.minsize(650, 600)
@@ -41,7 +41,7 @@ class GitHubFollowersApp(ctk.CTk):
         # Logotipo
         try:
             from tkinter import PhotoImage
-            logo_img = PhotoImage(file="C:/Users/Wilson/Desktop/Estudos/Programacao/JavaScript/following-followers/python/assets/OIG4.png")
+            logo_img = PhotoImage(file="caminho/para/imagem.png") # Caminho absoluto do logotipo
             # Tamanho proporcional à janela
             logo_width = max(48, min(96, int(self.winfo_width() * 0.08)))
             logo_img = logo_img.subsample(max(1, int(logo_img.width() / logo_width)))
